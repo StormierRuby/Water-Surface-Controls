@@ -1,9 +1,9 @@
-using System;
 using Colossal.IO.AssetDatabase;
 using Colossal.Logging;
 using Game;
 using Game.Modding;
 using Game.SceneFlow;
+using System;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
