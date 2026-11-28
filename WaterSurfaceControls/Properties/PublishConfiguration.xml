@@ -1,39 +1,31 @@
-﻿<Publish>
-	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
-	<ModId Value="" />
-	<!--Name of the mod to display to players-->
-	<DisplayName Value="Water Surface Controls" />
-	<!--Short description of the mod-->
-	<ShortDescription Value="Tune whitecaps, ocean swell and native water materials from the Cities: Skylines II options menu." />
-	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
-	<!--LongDescription Value="This is a long description" /-->
-	<LongDescription>
-		Water Surface Controls gives you control over the native water surface. Start with scattered whitecaps, then tune the long swell and its secondary wave band independently. Other groups let you adjust water clarity and color, surface smoothness, fine ripples and underwater caustics.
+<?xml version="1.0" encoding="utf-8"?>
+<Publish>
+  <!-- First upload only. Keep the ID returned by Paradox Mods here for later releases. -->
+  <ModId Value="" />
+  <DisplayName Value="Water Surface Controls" />
+  <ShortDescription Value="Tune whitecaps, ocean swell, water clarity and reflections. Save and share your own water presets." />
+  <LongDescription>
+Give the water in your city a long rolling swell, a finer ripple pattern or just a few whitecaps. Water Surface Controls uses the game's native water rendering and lets you change its appearance from the options menu.
 
-		Open Options → Water Surface Controls after loading a city. The default profile adjusts foam only. To try longer waves, open Waves → Ocean swell and select the long swell preset. Switch off Apply adjustments in General to compare the same view with the game's water.
+**Getting started**
+Load a city and open Options → Water Surface Controls. A fresh installation starts with foam only. For a fuller look, choose General → Balanced starting preset. It blends broad and medium waves, follows the game's wind direction and adds underwater light patterns in the shallows. Switch off Enable water adjustments to restore the game's water.
 
-		Includes English and Brazilian Portuguese. Settings apply across cities. Ocean swell requires a surface classified as ocean, sea or lake by the game. Pool surfaces are excluded.
-	</LongDescription>
-	<!--Thumbnail-->
-	<Thumbnail Value="Properties/Thumbnail.png" />
-	<!--Screenshot, can be set multiple times-->
-	<Screenshot Value="" />
-	<!--Tag, can be set multiple times-->
-	<Tag Value="" />
-	<!--Link to the forum post where the mod can be discussed-->
-	<ForumLink Value="" />
-	<!--Version of the mod-->
-	<ModVersion Value="1.4.1" />
-	<!--Recommended version of the base game to use the mod-->
-	<GameVersion Value="1.6.4f1" />
-	<!--Dependency for the mod, can be set multiple times-->
-	<Dependency Id="" />
-	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
-	<RequiredDLC Value="" />
-	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
-	<ChangeLog Value="First public release. Includes surface foam, two swell bands, material controls and caustics controls." />
-	<!--<ChangeLog>
-	</ChangeLog>-->
-	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
-	<ExternalLink Type="" Url="" />
+**What you can adjust**
+- Foam coverage, response to wind, roughness and texture scale.
+- Strength of the long and secondary wave bands, swell scale and fine ripples.
+- Water clarity, transmission and scattering colors, and near and far surface smoothness.
+- Caustics intensity and the wave band that forms the light pattern on the bottom.
+
+**Save and share**
+General → My presets has three slots. Each saves a separate .ini file. Use Open presets folder to back up a look or share it with another player.
+
+The settings apply across your cities. Ocean swell requires a compatible ocean, sea or lake surface. Available controls depend on how the game renders that surface. The interface is available in English and Brazilian Portuguese.
+  </LongDescription>
+  <Thumbnail Value="Properties/Thumbnail.png" />
+  <Screenshot Value="Properties/WaterSurfaceInGame.jpg" />
+  <Tag Value="Code Mod" />
+  <ModVersion Value="1.0" />
+  <GameVersion Value="1.6.4f1" />
+  <ChangeLog Value="First public release. Includes surface foam, two-band ocean swell, material and caustics controls, and shareable presets. The Balanced starting preset follows the game's wind direction." />
+  <ExternalLink Type="github" Url="https://github.com/StormierRuby/Water-Surface-Controls" />
 </Publish>
