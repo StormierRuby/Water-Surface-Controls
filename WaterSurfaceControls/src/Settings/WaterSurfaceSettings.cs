@@ -1,8 +1,8 @@
-using System;
 using Colossal.IO.AssetDatabase;
 using Game.Modding;
 using Game.Settings;
 using Game.UI;
+using System;
 
 namespace WaterSurfaceControls
 {
