@@ -1,5 +1,7 @@
 # Water Surface Controls
 
+![Visualization](WaterSurfaceControls/WaterSurfaceControls/Properties/8.gif)
+
 Tune whitecap coverage, layer medium waves over a long swell, and adjust how water reflects and scatters light in **Cities: Skylines II**. The mod uses the game's native water surface. Its settings are visual and apply across the cities you load.
 
 **Mod version** 1.5.1 · **Target game version** 1.6.4f1 · **Languages** English and Brazilian Portuguese

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Publish>
   <!-- First upload only. Keep the ID returned by Paradox Mods here for later releases. -->
-  <ModId Value="" />
+  <ModId Value="170186"/>
   <DisplayName Value="Water Surface Controls" />
   <ShortDescription Value="Tune whitecaps, ocean swell, water clarity and reflections. Save and share your own water presets." />
   <LongDescription>
@@ -13,6 +13,7 @@ Load a city and open Options → Water Surface Controls. A fresh installation st
 **What you can adjust**
 - Foam coverage, response to wind, roughness and texture scale.
 - Strength of the long and secondary wave bands, swell scale and fine ripples.
+- Wind direction adjustments.
 - Water clarity, transmission and scattering colors, and near and far surface smoothness.
 - Caustics intensity and the wave band that forms the light pattern on the bottom.
 
@@ -22,7 +23,14 @@ General → My presets has three slots. Each saves a separate .ini file. Use Ope
 The settings apply across your cities. Ocean swell requires a compatible ocean, sea or lake surface. Available controls depend on how the game renders that surface. The interface is available in English and Brazilian Portuguese.
   </LongDescription>
   <Thumbnail Value="Properties/Thumbnail.png" />
-  <Screenshot Value="Properties/WaterSurfaceInGame.jpg" />
+	<Screenshot Value="Properties/WaterSurfaceInGame.jpg"/>
+	<Screenshot Value="Properties/1.jpg"/>
+	<Screenshot Value="Properties/2.jpg"/>
+	<Screenshot Value="Properties/3.jpg"/>
+	<Screenshot Value="Properties/4.jpg"/>
+	<Screenshot Value="Properties/5.jpg"/>
+	<Screenshot Value="Properties/6.jpg"/>
+	<Screenshot Value="Properties/7.jpg"/>
   <Tag Value="Code Mod" />
   <ModVersion Value="1.0" />
   <GameVersion Value="1.6.4f1" />

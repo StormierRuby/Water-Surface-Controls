@@ -1,5 +1,7 @@
 # Water Surface Controls
 
+![Visualização](WaterSurfaceControls/WaterSurfaceControls/Properties/8.gif)
+
 Ajuste a espuma, combine ondas longas e médias e controle como a água de **Cities: Skylines II** responde à luz. O mod usa a superfície de água nativa do jogo. Os ajustes são visuais e se aplicam às cidades que você carregar.
 
 **Versão do mod** 1.5.1 · **Versão-alvo do jogo** 1.6.4f1 · **Interface** Português do Brasil e inglês
