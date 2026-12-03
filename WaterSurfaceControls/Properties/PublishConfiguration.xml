@@ -5,6 +5,8 @@
   <DisplayName Value="Water Surface Controls" />
   <ShortDescription Value="Tune whitecaps, ocean swell, water clarity and reflections. Save and share your own water presets." />
   <LongDescription>
+*Updated for Park Adventures DLC*	  
+	  
 Give the water in your city a long rolling swell, a finer ripple pattern or just a few whitecaps. Water Surface Controls uses the game's native water rendering and lets you change its appearance from the options menu.
 
 **Getting started**
@@ -33,7 +35,7 @@ The settings apply across your cities. Ocean swell requires a compatible ocean, 
 	<Screenshot Value="Properties/7.jpg"/>
   <Tag Value="Code Mod" />
   <ModVersion Value="1.0" />
-  <GameVersion Value="1.6.4f1" />
+  <GameVersion Value="1.7.*" />
   <ChangeLog Value="First public release. Includes surface foam, two-band ocean swell, material and caustics controls, and shareable presets. The Balanced starting preset follows the game's wind direction." />
   <ExternalLink Type="github" Url="https://github.com/StormierRuby/Water-Surface-Controls" />
 </Publish>
